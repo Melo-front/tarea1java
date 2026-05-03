@@ -1,0 +1,9 @@
+.tablaoperadores {
+    border-collapse: collapse;
+}
+
+.tablaoperadores th,
+.tablaoperadores td {
+    border: 1px solid black;
+    padding: 8px;
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <section>
+        <h1 class="text-center pt-5 bg-dark text-white pb-5"> Tarea 1 Java </h1>
+    </section>
+    <section class="Condicionales_Anidados ">
+        <div class="d-flex justify-content-center align-items-center">
+            <h2>Condicionales Anidados</h2>
+        </div>
+        <div class="d-flex flex-md-row">
+            <div class="w-50 d-flex justify-content-center align-items-center">
+            <ul>
+                <li>Los condicionales anidados son simplemente estructuras if, else if o else dentro de otro bloque condicional. Se utilizan cuando una condición adicional depende del resultado de una condición anterior. Es decir, son decisiones dentro de decisiones.</li>
+                <li>Esta estructura permite navegar entre opciones como si fuera un árbol de decisiones. Es muy útil cuando desarrollamos interfaces con múltiples niveles de interacción.</li>
+            </ul>
+            </div>
+        <div class="w-50">
+            <div>
+                <h3>Ejemplo</h3>
+            </div>
+            <div class="conteiner consola-js">
+                <pre><code class="language-js">
+                let edad = 25;
+                let experiencia = true;
+
+                if (edad >= 18) {
+                    if (experiencia) {
+                        console.log("Puedes aplicar a puestos senior.");
+                    } else {
+                        console.log("Puedes aplicar a puestos junior.");
+                    }
+                } else {
+                    console.log("Aún no puedes aplicar.");
+                }
+                </code></pre>
+            </div>
+            
+        </div>
+        </div>
+        
+    </section>
+
+    <section class="operadores_lógicos flex-md-row">
+        <div class="d-flex justify-content-center align-items-center">
+            <h2>Operadores lógicos</h2>
+        </div>
+        <div class="d-flex ">
+            <div class="w-50 d-flex flex-column justify-content-center align-items-center">
+            
+            <p class="ps-3">Los operadores lógicos se utilizan normalmente con valores booleanos (lógicos); cuando lo son, devuelven un valor booleano. Sin embargo, los operadores && y || en realidad devuelven el valor de uno de los operandos especificados, por lo que si estos operadores se utilizan con valores no booleanos, pueden devolver un valor no booleano. Los operadores lógicos se describen en la siguiente tabla.</p>
+            <table class="tablaoperadores">
+                <thead>
+                    <tr>
+                    <th>Operador</th>
+                    <th>Nombre</th>
+                    <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td>&amp;&amp;</td>
+                    <td>AND</td>
+                    <td>Verdadero si ambas condiciones son verdaderas</td>
+                    </tr>
+                    <tr>
+                    <td>||</td>
+                    <td>OR</td>
+                    <td>Verdadero si al menos una condición es verdadera</td>
+                    </tr>
+                    <tr>
+                    <td>!</td>
+                    <td>NOT</td>
+                    <td>Invierte el valor lógico (true ↔ false)</td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+        <div class="w-50">
+            <div>
+                <h3>Ejemplo</h3>
+            </div>
+            <div class="container consola-js">
+                <pre><code class="language-js">
+                let edad = 20;
+                let tieneID = true;
+
+                if (edad >= 18 && tieneID) {
+                console.log("Puede entrar");
+                }
+
+
+                let tienePermiso = true;
+
+                if (edad >= 18 || tienePermiso) {
+                console.log("Puede entrar con permiso");
+                }
+
+                let tieneID2 = false;
+
+                if (!tieneID2) {
+                console.log("No tiene identificación");
+                }
+
+                </code></pre>
+            </div>
+            
+        </div>
+        </div>
+        
+    </section>
+    
+    <footer>
+        <ul>
+            <li><a href="https://www.programarya.com/Cursos/Javascript/condicionales-javascript/condicionales-anidados-javascript">programarya.com</a></li>
+            <li><a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Expressions_and_operators">developer.mozilla.org</a></li>
+        </ul>
+    </footer>
+    <script src="js/CondicionalesAnidados.js" defer></script>
+    <script src="js/Operadores.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+    
+</body>
+</html>
