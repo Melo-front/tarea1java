@@ -16,14 +16,14 @@
         <div class="d-flex justify-content-center align-items-center">
             <h2>Condicionales Anidados</h2>
         </div>
-        <div class="d-flex flex-md-row">
-            <div class="w-50 d-flex justify-content-center align-items-center">
+        <div class="d-flex flex-column flex-md-row">
+            <div class="d-flex justify-content-center align-items-center">
             <ul>
                 <li>Los condicionales anidados son simplemente estructuras if, else if o else dentro de otro bloque condicional. Se utilizan cuando una condición adicional depende del resultado de una condición anterior. Es decir, son decisiones dentro de decisiones.</li>
                 <li>Esta estructura permite navegar entre opciones como si fuera un árbol de decisiones. Es muy útil cuando desarrollamos interfaces con múltiples niveles de interacción.</li>
             </ul>
             </div>
-        <div class="w-50">
+        <div class="col-12 col-md-6">
             <div>
                 <h3>Ejemplo</h3>
             </div>
@@ -49,12 +49,12 @@
         
     </section>
 
-    <section class="operadores_lógicos flex-md-row">
+    <section class="operadores_lógicos">
         <div class="d-flex justify-content-center align-items-center">
             <h2>Operadores lógicos</h2>
         </div>
-        <div class="d-flex ">
-            <div class="w-50 d-flex flex-column justify-content-center align-items-center">
+        <div class="d-flex flex-column flex-md-row">
+            <div class="d-flex flex-column justify-content-center align-items-center">
             
             <p class="ps-3">Los operadores lógicos se utilizan normalmente con valores booleanos (lógicos); cuando lo son, devuelven un valor booleano. Sin embargo, los operadores && y || en realidad devuelven el valor de uno de los operandos especificados, por lo que si estos operadores se utilizan con valores no booleanos, pueden devolver un valor no booleano. Los operadores lógicos se describen en la siguiente tabla.</p>
             <table class="tablaoperadores">
@@ -84,7 +84,7 @@
                 </tbody>
             </table>
             </div>
-        <div class="w-50">
+        <div class="col-12 col-md-6" >
             <div>
                 <h3>Ejemplo</h3>
             </div>
@@ -118,6 +118,47 @@
         
     </section>
     
+<section class="arra">
+        <div class="d-flex justify-content-center align-items-center">
+            <h2>Arrays</h2>
+        </div>
+        <div class="d-flex flex-column flex-md-row">
+            <div class="d-flex flex-column justify-content-center align-items-center">
+             
+            <ul>
+                <li>El objeto Array de JavaScript es un objeto global que es usado en la construcción de arrays, que son objetos tipo lista de alto nivel.</li>
+                <li>Los arrays son objetos similares a una lista cuyo prototipo proporciona métodos para efectuar operaciones de recorrido y de mutación. Tanto la longitud como el tipo de los elementos de un array son variables. Dado que la longitud de un array puede cambiar en cualquier momento, y los datos se pueden almacenar en ubicaciones no contiguas, no hay garantía de que los arrays de JavaScript sean densos; esto depende de cómo el programador elija usarlos. En general estas características son cómodas, pero si, en su caso particular, no resultan deseables, puede considerar el uso de arrays con tipo.</li>
+            
+            
+            
+            </div>
+        <div class="col-12 col-md-6" >
+            <div>
+                <h3>Ejemplo</h3>
+            </div>
+            <div class="container consola-js">
+                <pre><code class="language-js">
+                let edades=[18,30,40,35,22,50];
+
+                let frutas=["manzana", "pera","piña","mora","banano"];
+
+                let identificación=["cedula", "pasaporte","NIT","contraseña"]
+
+                console.log(edades)
+
+                console.log(frutas)
+
+                console.log(identificación)
+
+                </code></pre>
+            </div>
+            
+        </div>
+        </div>
+        
+    </section>
+
+
     <footer>
         <ul>
             <li><a href="https://www.programarya.com/Cursos/Javascript/condicionales-javascript/condicionales-anidados-javascript">programarya.com</a></li>
@@ -126,6 +167,7 @@
     </footer>
     <script src="js/CondicionalesAnidados.js" defer></script>
     <script src="js/Operadores.js" defer></script>
+    <script src="js/arrays.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
     
 </body>
