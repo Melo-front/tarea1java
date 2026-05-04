@@ -158,6 +158,67 @@
         
     </section>
 
+<section class="objet">
+        <div class="d-flex justify-content-center align-items-center">
+            <h2>Objetos en javascript</h2>
+        </div>
+        <div class="d-flex flex-column flex-md-row">
+            <div class="d-flex flex-column justify-content-center align-items-center">
+             
+            <ul>
+                <li>JavaScript está diseñado en un paradigma simple basado en objetos. Un objeto es una colección de propiedades, y una propiedad es una asociación entre un nombre (o clave) y un valor. El valor de una propiedad puede ser una función, en cuyo caso la propiedad es conocida como un método. Además de los objetos que están predefinidos en el navegador, puedes definir tus propios objetos. Este capítulo describe cómo usar objetos, propiedades, funciones y métodos; y cómo crear tus propios objectos.</li>
+                <h3>Visión general sobre Objetos</h3>
+                <li>Los objetos en JavaScript, como en tantos otros lenguajes de programación, se pueden comparar con objetos de la vida real. El concepto de Objetos en JavaScript se puede entender con objetos tangibles de la vida real.</li>
+                <li>En JavaScript, un objeto es un entidad independiente con propiedades y tipos. Compáralo con una taza, por ejemplo. Una taza es un objeto con propiedades. Una taza tiene un color, un diseño, un peso, un material del que está hecha, etc. Del mismo modo, los objetos de JavaScript pueden tener propiedades que definan sus características</li>
+            
+            </div>
+        <div class="col-12 col-md-6" >
+            <div>
+                <h3>Ejemplo</h3>
+            </div>
+            <div class="container consola-js">
+                <pre><code class="language-js">
+            function Car(fabricante, model, year) {
+            this.fabricante = fabricante;
+            this.model = model;
+            this.year = year;
+            }
+
+            const car1 = new Car("Ford", "Mustang", 1969);
+            const car2 = new Car("Ferrari", "488 GTB", 2019);
+            const car3 = new Car("Lamborghini", "Huracán EVO", 2020);
+
+            function Comic(titulo, editorial, year) {
+            this.titulo = titulo;
+            this.editorial = editorial;
+            this.year = year;
+            }
+
+            const comic1 = new Comic("Spider-Man", "Marvel", 1962);
+            const comic2 = new Comic("Batman", "DC", 1939);
+            const comic3 = new Comic("Watchmen", "DC", 1986);
+
+            function Celular(marca, modelo, year) {
+            this.marca = marca;
+            this.modelo = modelo;
+            this.year = year;
+            }
+
+            const cel1 = new Celular("Apple", "iPhone 14", 2022);
+            const cel2 = new Celular("Samsung", "Galaxy S23", 2023);
+            const cel3 = new Celular("Xiaomi", "Redmi Note 12", 2023);
+
+            console.table([car1,car2,car3])
+            console.table([comic1, comic2, comic3]);
+            console.table([cel1, cel2, cel3]);
+
+                </code></pre>
+            </div>
+            
+        </div>
+        </div>
+        
+    </section>
 
     <footer>
         <ul>
@@ -168,6 +229,7 @@
     <script src="js/CondicionalesAnidados.js" defer></script>
     <script src="js/Operadores.js" defer></script>
     <script src="js/arrays.js" defer></script>
+    <script src="js/objetos.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
     
 </body>
