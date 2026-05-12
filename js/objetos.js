@@ -31,3 +31,52 @@ const cel3 = new Celular("Xiaomi", "Redmi Note 12", 2023);
 console.table([car1,car2,car3])
 console.table([comic1, comic2, comic3]);
 console.table([cel1, cel2, cel3]);
+
+let personas = [
+  
+];
+
+mostrarObjetos();
+
+function crearObjeto() {
+
+  
+  let nombre = document.getElementById("nombre").value;
+
+  let edad = document.getElementById("edad").value;
+
+  let edad = document.getElementById("carrera").value;
+
+  let nuevaPersona = {
+    nombre: nombre,
+    edad: edad,
+    carrera: carrera,
+  };
+
+  
+  personas.push(nuevaPersona);
+
+  
+  mostrarObjetos();
+}
+
+function mostrarObjetos() {
+
+  let resultado = document.getElementById("resultado");
+
+  resultado.innerHTML = "";
+
+  for(let i = 0; i < personas.length; i++) {
+
+    resultado.innerHTML += `
+      <p>
+        Nombre: ${personas[i].nombre}
+        <br>
+        Edad: ${personas[i].edad}
+        <br>
+        Carrera: ${personas[i].carrera}
+      </p>
+      <hr>
+    `;
+  }
+}
