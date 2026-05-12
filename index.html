@@ -128,9 +128,47 @@
             <ul>
                 <li>El objeto Array de JavaScript es un objeto global que es usado en la construcción de arrays, que son objetos tipo lista de alto nivel.</li>
                 <li>Los arrays son objetos similares a una lista cuyo prototipo proporciona métodos para efectuar operaciones de recorrido y de mutación. Tanto la longitud como el tipo de los elementos de un array son variables. Dado que la longitud de un array puede cambiar en cualquier momento, y los datos se pueden almacenar en ubicaciones no contiguas, no hay garantía de que los arrays de JavaScript sean densos; esto depende de cómo el programador elija usarlos. En general estas características son cómodas, pero si, en su caso particular, no resultan deseables, puede considerar el uso de arrays con tipo.</li>
-            
-            
-            
+            </ul>
+            <table class="tablaarray">
+                <thead>
+                    <tr>
+                        <th>Método</th>
+                        <th>¿Qué hace?</th>
+                        <th>Ejemplo</th>
+                        <th>Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>push()</td>
+                        <td>Agrega elementos al final del array</td>
+                        <td>array.push("Juan")</td>
+                        <td>Añade "Juan" al final</td>
+                    </tr>
+
+                    <tr>
+                        <td>pop()</td>
+                        <td>Elimina el último elemento del array</td>
+                        <td>array.pop()</td>
+                        <td>Borra el último elemento</td>
+                    </tr>
+
+                    <tr>
+                        <td>unshift()</td>
+                        <td>Agrega elementos al inicio del array</td>
+                        <td>array.unshift("Juan")</td>
+                        <td>Añade "Juan" al inicio</td>
+                    </tr>
+
+                    <tr>
+                        <td>shift()</td>
+                        <td>Elimina el primer elemento del array</td>
+                        <td>array.shift()</td>
+                        <td>Borra el primer elemento</td>
+                    </tr>
+                </tbody>
+            </table>
+
             </div>
         <div class="col-12 col-md-6" >
             <div>
@@ -170,7 +208,35 @@
                 <h3>Visión general sobre Objetos</h3>
                 <li>Los objetos en JavaScript, como en tantos otros lenguajes de programación, se pueden comparar con objetos de la vida real. El concepto de Objetos en JavaScript se puede entender con objetos tangibles de la vida real.</li>
                 <li>En JavaScript, un objeto es un entidad independiente con propiedades y tipos. Compáralo con una taza, por ejemplo. Una taza es un objeto con propiedades. Una taza tiene un color, un diseño, un peso, un material del que está hecha, etc. Del mismo modo, los objetos de JavaScript pueden tener propiedades que definan sus características</li>
-            
+                <h3>Llave - valor</h3>
+                <p>
+                    Dentro de un objeto, la información se guarda en pares llamados llave y valor.
+
+                    <li>La llave (key) es el nombre que identifica una propiedad del objeto.</li>
+                    <li>El valor (value) es el dato almacenado en esa propiedad.</li>
+
+                    La llave funciona como una etiqueta para encontrar la información fácilmente, mientras que el valor representa el contenido real guardado.
+                </p>
+                <h3>Acceder a una llave</h3>
+                <p>
+                    Acceder a una llave significa obtener el valor almacenado dentro de una propiedad del objeto.
+
+                    En JavaScript existen dos formas principales de hacerlo:<br>
+
+                    <li>Con notación de punto .</li>
+                    <li>Con notación de corchetes []</li><br>
+
+                    Esto permite leer información específica guardada dentro del objeto para usarla en operaciones, mostrarla en pantalla o modificarla.
+                </p>
+                <h3>Actualizar el valor de una llave</h3>
+                <p>
+                    Actualizar el valor de una llave significa cambiar la información almacenada en una propiedad del objeto.
+                    <br>
+                    Para hacerlo, se accede primero a la llave y luego se asigna un nuevo valor usando el operador =.
+                    <br>
+                    Esto permite modificar datos dinámicamente durante la ejecución del programa, por ejemplo cambiar nombres, edades, estados, cantidades o configuraciones.
+                </p>
+            </ul>
             </div>
         <div class="col-12 col-md-6" >
             <div>

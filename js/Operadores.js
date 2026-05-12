@@ -13,6 +13,10 @@ if (edad1 >= 18 || tienePermiso) {
   console.log("OR: Puede entrar con permiso");
 }
 
+if (0) {
+  console.log("OR: Puede entrar con permiso");
+}
+
 let tieneID2 = false;
 
 if (!tieneID2) {

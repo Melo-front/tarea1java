@@ -1,9 +1,11 @@
-.tablaoperadores {
+.tablaoperadores,.tablaarray {
     border-collapse: collapse;
 }
 
 .tablaoperadores th,
-.tablaoperadores td {
+.tablaoperadores td,
+.tablaarray th,
+.tablaarray td {
     border: 1px solid black;
     padding: 8px;
 }
