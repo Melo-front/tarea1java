@@ -168,6 +168,19 @@
                     </tr>
                 </tbody>
             </table>
+            <input type="text" id="dato" class="m-5">
+            <div class="d-flex flex-column flex-md-row">
+            
+            <button onclick="agregarDato()" class="m-5">Agregar</button>
+            <button onclick="quitarDato()" class="m-5">Quitar</button>
+            <button onclick="quitarInicio()" class="m-5">Quitar al inicio</button>
+            <button onclick="agregarInicio()" class="m-5">Agregar al inicio</button>
+            </div>
+            
+            <h2>Lista:</h2>
+
+            <ul id="lista"></ul>
+
 
             </div>
         <div class="col-12 col-md-6" >
@@ -237,6 +250,8 @@
                     Esto permite modificar datos dinámicamente durante la ejecución del programa, por ejemplo cambiar nombres, edades, estados, cantidades o configuraciones.
                 </p>
             </ul>
+
+            
             </div>
         <div class="col-12 col-md-6" >
             <div>
